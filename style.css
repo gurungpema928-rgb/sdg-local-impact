@@ -1,0 +1,313 @@
+
+/* Green Lamjung - Main Stylesheet */
+
+/* 1. CSS Variables */
+:root {
+    --primary: #176b45;
+    --primary-dark: #104d32;
+    --secondary: #e8f5ec;
+    --background: #f5f8f5;
+    --white: #ffffff;
+    --text: #26352c;
+    --muted: #607267;
+    --border: #d5e3d8;
+    --danger: #c62828;
+    --shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* 2. Basic Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* 3. Header */
+header {
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+    color: var(--white);
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 1.05rem;
+}
+
+.sdg-label {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 6px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+}
+
+/* 4. Navigation - Flexbox */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: var(--primary-dark);
+    padding: 12px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    padding: 9px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--primary);
+}
+
+/* 5. Main Content */
+main {
+    width: 90%;
+    max-width: 1150px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: var(--white);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    scroll-margin-top: 20px;
+}
+
+h2 {
+    color: var(--primary);
+    margin-bottom: 18px;
+    border-bottom: 2px solid var(--secondary);
+    padding-bottom: 8px;
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+/* 6. Search, Filter and Sort */
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.control-group {
+    flex: 1 1 200px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: var(--white);
+    color: var(--text);
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+.favourite-filter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.favourite-filter input {
+    width: auto;
+}
+
+/* 7. Waste Cards - CSS Grid */
+.waste-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+article {
+    background-color: var(--secondary);
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid var(--primary);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+article:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+}
+
+article h3 {
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+}
+
+article p {
+    margin-bottom: 7px;
+}
+
+/* 8. Buttons */
+button {
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: var(--primary-dark);
+}
+
+button:focus-visible,
+nav a:focus-visible {
+    outline: 3px solid #e3a008;
+    outline-offset: 3px;
+}
+
+.favourite-btn {
+    margin-bottom: 12px;
+}
+
+/* 9. Summary */
+.summary-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.summary-content p {
+    background-color: var(--secondary);
+    padding: 15px;
+    border-radius: 6px;
+    flex: 1 1 200px;
+}
+
+.summary-content strong {
+    color: var(--primary-dark);
+}
+
+/* 10. Report Form */
+#reportForm {
+    max-width: 650px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.error {
+    display: block;
+    color: var(--danger);
+    font-size: 0.9rem;
+    margin-top: 4px;
+}
+
+#formMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* 11. Footer */
+footer {
+    background-color: var(--primary-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer p {
+    margin-bottom: 6px;
+}
+
+/* 12. Tablet Responsive Design */
+@media (max-width: 900px) {
+    .waste-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main {
+        width: 94%;
+    }
+}
+
+/* 13. Mobile Responsive Design */
+@media (max-width: 600px) {
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        width: 100%;
+        text-align: center;
+    }
+
+    main {
+        width: 94%;
+        margin: 18px auto;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    .waste-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .controls {
+        flex-direction: column;
+    }
+
+    .summary-content {
+        flex-direction: column;
+    }
+}

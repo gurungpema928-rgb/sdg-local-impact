@@ -1,0 +1,138 @@
+
+[
+    {
+        "id": 1,
+        "toleName": "Film Hall Tole",
+        "wardNo": 7,
+        "collectionDay": "Wednesday",
+        "frequency": "Weekly",
+        "wasteType": "Mixed",
+        "monthlyFee": 250
+    },
+    {
+        "id": 2,
+        "toleName": "Thakle",
+        "wardNo": 2,
+        "collectionDay": "Wednesday",
+        "frequency": "Weekly",
+        "wasteType": "Household",
+        "monthlyFee": 120
+    },
+    {
+        "id": 3,
+        "toleName": "Gahate",
+        "wardNo": 4,
+        "collectionDay": "Irregular",
+        "frequency": "Monthly",
+        "wasteType": "Mixed",
+        "monthlyFee": 150
+    },
+    {
+        "id": 4,
+        "toleName": "Fedikuna",
+        "wardNo": 8,
+        "collectionDay": "Friday",
+        "frequency": "Weekly",
+        "wasteType": "Mixed",
+        "monthlyFee": 100
+    },
+    {
+        "id": 5,
+        "toleName": "Dharapani",
+        "wardNo": 6,
+        "collectionDay": "Thursday",
+        "frequency": "Weekly",
+        "wasteType": "Mixed",
+        "monthlyFee": 100
+    },
+    {
+        "id": 6,
+        "toleName": "Sainik Tole",
+        "wardNo": 9,
+        "collectionDay": "Sunday",
+        "frequency": "Weekly",
+        "wasteType": "Mixed",
+        "monthlyFee": 100
+    },
+    {
+        "id": 7,
+        "toleName": "Satrasey",
+        "wardNo": 3,
+        "collectionDay": "Wednesday",
+        "frequency": "Weekly",
+        "wasteType": "Household",
+        "monthlyFee": 120
+    },
+    {
+        "id": 8,
+        "toleName": "Koiralaphat",
+        "wardNo": 1,
+        "collectionDay": "Tuesday",
+        "frequency": "Monthly",
+        "wasteType": "Mixed",
+        "monthlyFee": 120
+    },
+    {
+        "id": 9,
+        "toleName": "Lamakhet",
+        "wardNo": 5,
+        "collectionDay": "Friday",
+        "frequency": "Weekly",
+        "wasteType": "Mixed",
+        "monthlyFee": 100
+    },
+    {
+        "id": 10,
+        "toleName": "Parewadanda",
+        "wardNo": 10,
+        "collectionDay": "Thursday",
+        "frequency": "Weekly",
+        "wasteType": "Mixed",
+        "monthlyFee": 100
+    },
+    {
+        "id": 11,
+        "toleName": "Santi Tole",
+        "wardNo": 11,
+        "collectionDay": "Monday",
+        "frequency": "Weekly",
+        "wasteType": "Mixed",
+        "monthlyFee": 100
+    },
+    {
+        "id": 12,
+        "toleName": "Jalpachowk",
+        "wardNo": 8,
+        "collectionDay": "Wednesday",
+        "frequency": "Weekly",
+        "wasteType": "Household",
+        "monthlyFee": 150
+    },
+    {
+        "id": 13,
+        "toleName": "Dhaneshowr",
+        "wardNo": 9,
+        "collectionDay": "Monday & Friday",
+        "frequency": "Twice a week",
+        "wasteType": "Mixed",
+        "monthlyFee": 150
+    },
+    {
+        "id": 14,
+        "toleName": "Suryadarshan Height",
+        "wardNo": 8,
+        "collectionDay": "Saturday & Wednesday",
+        "frequency": "Weekly",
+        "wasteType": "Mixed",
+        "monthlyFee": 150
+    },
+    {
+        "id": 15,
+        "toleName": "Laxmi Chowk",
+        "wardNo": 10,
+        "collectionDay": "Thursday",
+        "frequency": "Weekly",
+        "wasteType": "Mixed",
+        "monthlyFee": 150
+    }
+]
