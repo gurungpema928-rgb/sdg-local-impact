@@ -69,3 +69,17 @@ This project helped me improve my understanding of HTML, CSS, JavaScript and JSO
 The experience taught me that using AI is more useful when I ask questions, practise examples, test the code and understand why something works.
 
 My main goal was to learn how to build a website, not just submit a finished assignment.
+
+## 8. Claude Code (16 December 2026)
+
+Claude Code was used to check this project against the assignment PDF and to edit the files. The changes below were written by the AI:
+
+- **script.js:** split the one large block into small named functions. Text typed in the form is now escaped before it goes into a card, keyboard focus stays on the favourite button, and the form moves to the first wrong field.
+- **style.css:** changed from desktop first (`max-width`) to mobile first (`min-width`), and added a skip link.
+- **index.html:** linked the error messages to their fields with `aria-describedby`, and added the census and waste survey figures with sources in the About section.
+- **images/favicon.svg:** drew a small site icon, because Lighthouse reported a missing one.
+- **README.md and NETWORK.md:** added the live link and the real URL, and marked what still has to be recorded from the live site.
+
+Claude Code also wrote a study guide with explanations and practice changes for the viva. It is not part of this repository.
+
+The AI noticed that Suryadarshan Height (record 14) had two collection days but said "Weekly". I confirmed it is twice a week, and the AI corrected that one value. The other records in data.json and the entries in sources.md were not changed by the AI.

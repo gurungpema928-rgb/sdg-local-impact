@@ -6,6 +6,11 @@ Green Lamjung is a local waste collection information website for Sundar Bazar M
 
 It helps residents find waste collection days, frequency, waste types and monthly fees in different toles.
 
+## Live Site
+https://gurungpema928-rgb.github.io/sdg-local-impact/
+
+(Works after GitHub Pages is turned on in Settings > Pages.)
+
 ## Sustainable Development Goal
 **SDG 11: Sustainable Cities and Communities**
 
@@ -43,7 +48,12 @@ Residents may not always know when waste collectors will visit their tole. This 
 - `script.js` – Search, filtering, sorting, favourites and form validation.
 - `data.json` – Local waste collection records.
 - `sources.md` – Sources of collected information.
+- `NETWORK.md` – HTTP, caching, URL and DNS notes for the live site.
+- `AI_LOG.md` – How AI was used.
 - `README.md` – Project documentation.
+
+## Run It Locally
+`fetch()` does not work when `index.html` is opened by double click. Open the folder in VS Code and use the Live Server extension.
 
 ## Location
 Sundar Bazar Municipality, Lamjung, Nepal.
