@@ -10,10 +10,13 @@
 
     <title>Green Lamjung | Waste Collection Information</title>
 
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+
+    <a class="skip-link" href="#schedule">Skip to collection schedule</a>
 
     <header id="home">
         <h1>Green Lamjung</h1>
@@ -45,6 +48,17 @@
                 residents to manage household waste. This project
                 organizes local information in one place and supports
                 cleaner and more sustainable communities.
+            </p>
+
+            <p>
+                Nepal's 2021 census counted 27,043 people in this
+                municipality
+                (<a href="https://edusanjal.com/local-level/sundarbazar">Edusanjal local level profile</a>).
+                A survey of 60 newer municipalities in Nepal found that one
+                person creates about 115 grams of household waste a day
+                (<a href="https://doi.org/10.1177/0734242X20922588">Pathak et al., 2020</a>).
+                If that average is true here, it adds up to roughly
+                3 tonnes of household waste every day.
             </p>
 
             <p>
@@ -97,7 +111,7 @@
                 Show Favourite Toles Only
             </label>
 
-            <div id="waste-list" class="waste-grid" aria-live="polite">
+            <div id="waste-list" class="waste-grid">
                 <p>Loading waste collection information...</p>
             </div>
         </section>
@@ -105,7 +119,7 @@
         <section id="summary">
             <h2>Waste Collection Summary</h2>
 
-            <div class="summary-content">
+            <div class="summary-content" aria-live="polite">
                 <p>
                     Total Toles:
                     <strong id="totalToles">0</strong>
@@ -130,25 +144,25 @@
 
                 <div class="form-group">
                     <label for="toleName">Tole Name</label>
-                    <input type="text" id="toleName" name="toleName" required>
+                    <input type="text" id="toleName" name="toleName" aria-describedby="toleNameError" required>
                     <small class="error" id="toleNameError"></small>
                 </div>
 
                 <div class="form-group">
                     <label for="wardNo">Ward Number</label>
-                    <input type="number" id="wardNo" name="wardNo" min="1" max="11" required>
+                    <input type="number" id="wardNo" name="wardNo" aria-describedby="wardNoError" min="1" max="11" required>
                     <small class="error" id="wardNoError"></small>
                 </div>
 
                 <div class="form-group">
                     <label for="collectionDay">Collection Day</label>
-                    <input type="text" id="collectionDay" name="collectionDay" placeholder="Example: Monday or Irregular" required>
+                    <input type="text" id="collectionDay" name="collectionDay" aria-describedby="collectionDayError" placeholder="Example: Monday or Irregular" required>
                     <small class="error" id="collectionDayError"></small>
                 </div>
 
                 <div class="form-group">
                     <label for="frequency">Collection Frequency</label>
-                    <select id="frequency" name="frequency" required>
+                    <select id="frequency" name="frequency" aria-describedby="frequencyError" required>
                         <option value="">Select frequency</option>
                         <option value="Weekly">Weekly</option>
                         <option value="Twice a week">Twice a week</option>
@@ -160,7 +174,7 @@
 
                 <div class="form-group">
                     <label for="wasteType">Waste Type</label>
-                    <select id="wasteType" name="wasteType" required>
+                    <select id="wasteType" name="wasteType" aria-describedby="wasteTypeError" required>
                         <option value="">Select waste type</option>
                         <option value="Mixed">Mixed</option>
                         <option value="Household">Household</option>
@@ -170,7 +184,7 @@
 
                 <div class="form-group">
                     <label for="monthlyFee">Monthly Fee (NPR)</label>
-                    <input type="number" id="monthlyFee" name="monthlyFee" min="0" required>
+                    <input type="number" id="monthlyFee" name="monthlyFee" aria-describedby="monthlyFeeError" min="0" required>
                     <small class="error" id="monthlyFeeError"></small>
                 </div>
 
