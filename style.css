@@ -12,6 +12,7 @@
     --muted: #607267;
     --border: #d5e3d8;
     --danger: #c62828;
+    --focus: #e3a008;
     --shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
 }
 
@@ -33,16 +34,31 @@ body {
     line-height: 1.6;
 }
 
+/* Skip link: hidden until a keyboard user tabs to it */
+.skip-link {
+    position: absolute;
+    left: 10px;
+    top: -60px;
+    padding: 10px 16px;
+    background-color: var(--white);
+    color: var(--primary-dark);
+    border-radius: 6px;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
 /* 3. Header */
 header {
     background: linear-gradient(135deg, var(--primary-dark), var(--primary));
     color: var(--white);
     text-align: center;
-    padding: 45px 20px;
+    padding: 30px 15px;
 }
 
 header h1 {
-    font-size: 2.5rem;
+    font-size: 2rem;
     margin-bottom: 8px;
 }
 
@@ -61,9 +77,9 @@ header p {
 /* 4. Navigation - Flexbox */
 nav {
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
-    flex-wrap: wrap;
     gap: 10px;
     background-color: var(--primary-dark);
     padding: 12px;
@@ -74,6 +90,8 @@ nav a {
     text-decoration: none;
     padding: 9px 15px;
     border-radius: 5px;
+    width: 100%;
+    text-align: center;
     transition: background-color 0.3s;
 }
 
@@ -83,14 +101,14 @@ nav a:hover {
 
 /* 5. Main Content */
 main {
-    width: 90%;
+    width: 94%;
     max-width: 1150px;
-    margin: 30px auto;
+    margin: 18px auto;
 }
 
 section {
     background-color: var(--white);
-    padding: 25px;
+    padding: 18px;
     margin-bottom: 25px;
     border-radius: 10px;
     box-shadow: var(--shadow);
@@ -108,16 +126,16 @@ section p {
     margin-bottom: 12px;
 }
 
+section a {
+    color: var(--primary);
+}
+
 /* 6. Search, Filter and Sort */
 .controls {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: column;
     gap: 15px;
     margin-bottom: 20px;
-}
-
-.control-group {
-    flex: 1 1 200px;
 }
 
 label {
@@ -157,7 +175,7 @@ select:focus {
 /* 7. Waste Cards - CSS Grid */
 .waste-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr;
     gap: 20px;
 }
 
@@ -201,7 +219,7 @@ button:hover {
 
 button:focus-visible,
 nav a:focus-visible {
-    outline: 3px solid #e3a008;
+    outline: 3px solid var(--focus);
     outline-offset: 3px;
 }
 
@@ -212,7 +230,7 @@ nav a:focus-visible {
 /* 9. Summary */
 .summary-content {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: column;
     gap: 20px;
 }
 
@@ -220,7 +238,6 @@ nav a:focus-visible {
     background-color: var(--secondary);
     padding: 15px;
     border-radius: 6px;
-    flex: 1 1 200px;
 }
 
 .summary-content strong {
@@ -234,6 +251,10 @@ nav a:focus-visible {
 
 .form-group {
     margin-bottom: 16px;
+}
+
+[aria-invalid="true"] {
+    border-color: var(--danger);
 }
 
 .error {
@@ -260,54 +281,54 @@ footer p {
     margin-bottom: 6px;
 }
 
-/* 12. Tablet Responsive Design */
-@media (max-width: 900px) {
-    .waste-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
+/* The styles above are for phones. Wider screens add to them below. */
 
-    main {
-        width: 94%;
-    }
-}
-
-/* 13. Mobile Responsive Design */
-@media (max-width: 600px) {
+/* 12. Tablet: 601px and wider */
+@media (min-width: 601px) {
     header {
-        padding: 30px 15px;
+        padding: 45px 20px;
     }
 
     header h1 {
-        font-size: 2rem;
+        font-size: 2.5rem;
     }
 
-    nav {
-        flex-direction: column;
+    nav,
+    .controls,
+    .summary-content {
+        flex-direction: row;
+        flex-wrap: wrap;
     }
 
     nav a {
-        width: 100%;
-        text-align: center;
+        width: auto;
     }
 
     main {
-        width: 94%;
-        margin: 18px auto;
+        margin: 30px auto;
     }
 
     section {
-        padding: 18px;
+        padding: 25px;
+    }
+
+    .control-group,
+    .summary-content p {
+        flex: 1 1 200px;
     }
 
     .waste-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 13. Laptop: 901px and wider */
+@media (min-width: 901px) {
+    main {
+        width: 90%;
     }
 
-    .controls {
-        flex-direction: column;
-    }
-
-    .summary-content {
-        flex-direction: column;
+    .waste-grid {
+        grid-template-columns: repeat(3, 1fr);
     }
 }
