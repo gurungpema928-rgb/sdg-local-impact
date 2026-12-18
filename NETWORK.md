@@ -45,6 +45,10 @@ TODO: reload the live site, then write down which of these I saw for each file:
 - 304 Not Modified: The cached resource has not changed, so the browser can reuse its stored copy.
 - (from memory cache) or (from disk cache): The browser used its stored copy without asking the server.
 
+On my second reload, the data.json request showed 200 OK (from disk cache), meaning the browser used its locally stored copy.
+
+On an earlier load, the page request showed 304 Not Modified.
+
 ## 5. URL Anatomy
 
 A URL identifies the location of a resource on the internet.
@@ -83,11 +87,13 @@ A dynamic website can generate or change content based on user input, databases 
 
 Green Lamjung is a static website because it uses HTML, CSS, JavaScript and JSON without a backend server or database. JavaScript makes parts of the page interactive in the browser.
 
+
 ## 8. Evidence and Screenshots
 
-TODO: take these on the live site and save them in `images/`:
-1. Network tab showing the page request (method and status).
-2. Network tab showing the data.json request (method and status).
-3. Response headers.
-4. Second load (304 or from cache).
-5. Terminal showing the nslookup result.
+The following screenshots were captured while testing my published website.
+
+1. `images/network-page.png` – Network tab showing the website page request.
+2. `images/network-data.png` – Network tab showing the data.json request.
+3. `images/network-headers.png` – Response headers of data.json.
+4. `images/network-second-load.png` – Second-load caching behaviour.
+5. `images/nslookup.png` – PowerShell output showing the nslookup result.
