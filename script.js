@@ -6,6 +6,7 @@ const searchInput = document.getElementById("searchInput");
 const wasteFilter = document.getElementById("wasteFilter");
 const sortFee = document.getElementById("sortFee");
 const showFavourites = document.getElementById("showFavourites");
+const clearFilters = document.getElementById("clearFilters");
 const wasteList = document.getElementById("waste-list");
 const totalToles = document.getElementById("totalToles");
 const averageFee = document.getElementById("averageFee");
@@ -227,12 +228,22 @@ const startPage = (data) => {
     wasteFilter.addEventListener("change", displayToles);
     sortFee.addEventListener("change", displayToles);
     showFavourites.addEventListener("change", displayToles);
+
+    // Clear all filters
+    clearFilters.addEventListener("click", () => {
+        searchInput.value = "";
+        wasteFilter.value = "all";
+        sortFee.value = "low";
+        showFavourites.checked = false;
+
+        displayToles();
+    });
+
     wasteList.addEventListener("click", handleCardClick);
     reportForm.addEventListener("submit", handleFormSubmit);
 
     displayToles();
 };
-
 // 15. Friendly message when data.json fails to load
 const showLoadError = (error) => {
     wasteList.textContent =
@@ -256,3 +267,15 @@ fetch("data.json")
     })
     .then(startPage)
     .catch(showLoadError);
+// 17. Dark Mode Toggle
+const themeToggle = document.getElementById("themeToggle");
+
+themeToggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        themeToggle.textContent = "☀️ Light Mode";
+    } else {
+        themeToggle.textContent = "🌙 Dark Mode";
+    }
+});

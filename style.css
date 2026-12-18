@@ -332,3 +332,44 @@ footer p {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+/* 14. Dark Mode */
+body.dark-mode {
+    --primary: #4caf78;
+    --primary-dark: #173d2b;
+    --secondary: #263d31;
+    --background: #17231c;
+    --white: #223329;
+    --text: #e5eee8;
+    --muted: #b0c4b7;
+    --border: #405849;
+    --shadow: 0 3px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Dark Mode Toggle Button */
+#themeToggle {
+    margin-top: 18px;
+}
+/* 15. Project Developer Section */
+#developer {
+    text-align: center;
+}
+
+.developer-info {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.developer-info h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.developer-info p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
