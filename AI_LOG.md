@@ -60,9 +60,13 @@ I reviewed the code, followed the instructions, practised the concepts and teste
 
 ## 6. Independent Work and Learning
 
-I independently tested the website features, including Dark Mode, Light Mode and the Clear Filters button. I also practised understanding how these features work through the HTML, CSS and JavaScript code.
+I independently rewrote the Clear Filters feature in JavaScript. I practised writing the `addEventListener()` function and learned how to reset the search box, waste-type filter and fee sorting option. I also learned how to turn off the Show Favourites checkbox using `.checked = false`.
 
-Although AI helped generate and modify parts of the code, I tried to understand the implementation by asking questions, reviewing the code and testing the results. I still need more practice writing JavaScript features independently.
+During the process, I made some mistakes with variable names and JavaScript syntax. I corrected these mistakes and tested the updated feature on my website. The Clear Filters button worked successfully after my corrections.
+
+This activity helped me understand JavaScript event listeners, input values, Boolean values and how to refresh displayed results using `displayToles()`.
+
+I also independently tested Dark Mode, Light Mode and other website features. AI helped me understand concepts and check my work, but I practised rewriting and correcting the Clear Filters code myself.
 
 ## 7. Reflection
 

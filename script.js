@@ -230,15 +230,14 @@ const startPage = (data) => {
     showFavourites.addEventListener("change", displayToles);
 
     // Clear all filters
-    clearFilters.addEventListener("click", () => {
-        searchInput.value = "";
-        wasteFilter.value = "all";
-        sortFee.value = "low";
-        showFavourites.checked = false;
+   clearFilters.addEventListener("click", () => {
+    searchInput.value = "";
+    wasteFilter.value = "all";
+    sortFee.value = "low";
+    showFavourites.checked = false;
 
-        displayToles();
-    });
-
+    displayToles();
+});
     wasteList.addEventListener("click", handleCardClick);
     reportForm.addEventListener("submit", handleFormSubmit);
 
