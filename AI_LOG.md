@@ -58,9 +58,11 @@ ChatGPT helped generate and explain substantial parts of the HTML, CSS and JavaS
 
 I reviewed the code, followed the instructions, practised the concepts and tested the features. I understand that AI assistance was an important part of the development process.
 
-## 6. Independent Work to Complete
+## 6. Independent Work and Learning
 
-I will independently rewrite and test at least one small website feature to demonstrate my understanding of the programming concepts.
+I independently tested the website features, including Dark Mode, Light Mode and the Clear Filters button. I also practised understanding how these features work through the HTML, CSS and JavaScript code.
+
+Although AI helped generate and modify parts of the code, I tried to understand the implementation by asking questions, reviewing the code and testing the results. I still need more practice writing JavaScript features independently.
 
 ## 7. Reflection
 
